@@ -11,6 +11,7 @@ Java.
 
 # Disclaimer?
 "This is a work of fiction. Names, characters, businesses, places, events and incidents are either the products of the author’s imagination or used in a fictitious manner. Any resemblance to actual persons, living or dead, or actual events is purely coincidental."
+"Although the author and publisher have made every effort to ensure that the information in this project was correct at press time, the author and publisher do not assume and hereby disclaim any liability to any party for any loss, damage, or disruption caused by errors or omissions, whether such errors or omissions result from negligence, accident, or any other cause."
 
 # Disclaimer Why?
 Why not?
